@@ -94,6 +94,4 @@ README.md - Project overview and findings.
 
 Video Walkthrough 
 
-Ten-minute recorded walkthrough: [Capstone 1: Colorado Video Walkthrough ](https://youtu.be/oktYmeAQAzI)
-
-
+Ten-minute recorded walkthrough: [Capstone 1: Colorado Video Walkthrough ](https://youtu.be/RYXtiHzSeDQ)
